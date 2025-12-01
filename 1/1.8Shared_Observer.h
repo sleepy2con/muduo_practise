@@ -45,3 +45,5 @@ void Observer::notifyObservers()
         }
     }
 }
+
+// 重温下读写锁，shared_mutex啥的，重新了解下可重入的锁
